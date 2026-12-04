@@ -105,7 +105,7 @@ pkg install openjdk-21 -y</code></pre></div></li>
     <div class="blk"><div class="bar"><span>bash</span><button class="cp" type="button">Copy</button></div><pre><code>cd /sdcard/NebulaPS
 java -jar Nebula.jar</code></pre></div></li>
   <li>Once the console finishes initializing and generates <code>config.json</code>, stop the server by pressing <code>Ctrl</code> + <code>C</code> in Termux.</li>
-  <li>Open <code>/storage/emulated/0/NebulaPS/config.json</code> in a text editor. The only thing you can change is <code>bindPort</code>:
+  <li>Open <code>/storage/emulated/0/NebulaPS/data/config.json</code> in a text editor. The only thing you can change is <code>bindPort</code>:
     <ul>
       <li><code>httpServer</code> → <code>bindPort</code>: change it from <code>80</code> to <code>8080</code></li>
       <li><code>gameServer</code> → <code>bindPort</code>: change it from <code>80</code> to <code>8080</code></li>
